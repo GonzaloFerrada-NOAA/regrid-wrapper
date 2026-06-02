@@ -2,7 +2,7 @@
 
 The `rw` command provides a set of command-line tools for regridding.
 
-## MPAS to UGRID Conversion
+## MPAS to UGRID Conversion         
 
 1. `conda env create -f environment-uxarray.yaml`
 2. `cd <regrid-wrapper src>`
